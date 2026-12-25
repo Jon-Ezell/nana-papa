@@ -9,7 +9,9 @@ const EMBLEMS = {
   "service": '<path class="f" d="m32 27 4.400 9.500 10.300 1.300-7.600 7.100 2 10.200L32 50l-9.100 5.100 2-10.200-7.600-7.100 10.300-1.300z"/><path d="M21 6h22v13l-11 8-11-8zM28 6v18M36 6v18"/>',
   "love-family": '<path class="f" d="M32 19s-8-4.500-8-9.500A4.300 4.300 0 0 1 32 7a4.300 4.300 0 0 1 8 2.500c0 5-8 9.500-8 9.500z"/><circle cx="23" cy="41" r="14"/><circle cx="41" cy="41" r="14"/>',
   "world": '<path class="f" d="M8 22h48v32H8z"/><path d="M24 22v-8h16v8M17 22v32M47 22v32M8 54v3M56 54v3"/><circle cx="32" cy="38" r="6" fill="#FBF4E2"/>',
-  "loves": '<path class="f" d="M14 23c0-7 5-12 11-12 6 0 10 4 11 9 2 8 9 13 20 19-8 5-18 7-26 5-9-2-16-10-16-21z"/><path d="M14 20 6 23l8 3M27 30c3 6 10 9 18 9M28 44l-2 9M35 45l-1 8M8 54c14-2 32-2 48 0"/><circle cx="23" cy="19" r="1.300" fill="#FBF4E2" stroke="#FBF4E2"/>',
+  "birds": '<path class="f" d="M14 23c0-7 5-12 11-12 6 0 10 4 11 9 2 8 9 13 20 19-8 5-18 7-26 5-9-2-16-10-16-21z"/><path d="M14 20 6 23l8 3M27 30c3 6 10 9 18 9M28 44l-2 9M35 45l-1 8M8 54c14-2 32-2 48 0"/><circle cx="23" cy="19" r="1.300" fill="#FBF4E2" stroke="#FBF4E2"/>',
+  "food": '<path class="f" d="M20 21h24c0 9-4 15-12 15s-12-6-12-15z"/><path d="M21 8h22l1 13c0 9-4 15-12 15s-12-6-12-15zM32 36v20M22 56h20"/>',
+  "loves": '<path class="f" d="M5 42c0-7 4-9 13-10l8-9c1-1 2-1.500 4-1.500h8c3 0 5 1 7 3l6 7c5 1 8 4 8 9v4H5z"/><path d="M22 32h27M36 22v10M5 44h54M53 37h4" /><circle cx="18" cy="45" r="6.500" fill="#FBF4E2"/><circle cx="46" cy="45" r="6.500" fill="#FBF4E2"/><path d="M18 45h.01M46 45h.01"/>',
   "dogs-baseball": '<circle cx="32" cy="32" r="23" fill="#FBF4E2"/><path d="M17 14.500c8 10 8 25 0 35M47 14.500c-8 10-8 25 0 35" stroke="#B04C0E"/><path d="m18 22 6-3M20.500 29l6-1M20.500 35l6 1M18 42l6 3M46 22l-6-3M43.500 29l-6-1M43.500 35l-6 1M46 42l-6 3" stroke="#B04C0E"/>',
   "matters": '<path class="f" d="M25 28h14v24H25z"/><path d="M32 28v-5M32 23c-5-3-5-8 0-15 5 7 5 12 0 15zM17 52h30c0 4-4 6-8 6H25c-4 0-8-2-8-6zM47 53c6-1 7-8 1-8"/>',
 };
