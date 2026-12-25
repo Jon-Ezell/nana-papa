@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nana and Papa</title>
+<meta name="description" content="A deck of questions for Nana and Papa.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#DFCBA4">
+<meta name="apple-mobile-web-app-title" content="Nana and Papa">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-512.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preload" href="goudy.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<main id="home" class="screen">
+  <header class="cover">
+    <h1>Nana and Papa</h1>
+    <p>A deck of questions about their lives</p>
+  </header>
+
+  <fieldset class="who">
+    <legend>Who are you asking?</legend>
+    <div class="who-options">
+      <label><input type="radio" name="who" value="both" checked><span>Both</span></label>
+      <label><input type="radio" name="who" value="nana"><span>Nana</span></label>
+      <label><input type="radio" name="who" value="papa"><span>Papa</span></label>
+    </div>
+  </fieldset>
+
+  <button id="all" class="primary" type="button"></button>
+  <button id="resume" class="secondary" type="button" hidden></button>
+  <button id="open-saved" class="secondary" type="button"></button>
+
+  <h2>Or pick a category</h2>
+  <div id="categories" class="categories"></div>
+</main>
+
+<main id="deck" class="screen" hidden>
+  <header class="bar">
+    <button class="to-home" type="button">All decks</button>
+    <p id="count"></p>
+  </header>
+  <div id="stack" class="stack"></div>
+  <p id="live" class="sr" aria-live="polite"></p>
+  <nav class="controls" aria-label="Cards">
+    <button id="back" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Back</button>
+    <button id="save" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 15 4 9.2A4.2 4.2 0 0 1 12 7a4.2 4.2 0 0 1 8 2.2C20 15 12 20 12 20z"/></svg><span>Save</span></button>
+    <button id="shuffle" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4l9 10h5M3 17h4l3-3.3M13 10.300L16 7h5M18 4l3 3-3 3M18 14l3 3-3 3"/></svg>Shuffle</button>
+    <button id="next" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>Next</button>
+  </nav>
+</main>
+
+<main id="saved" class="screen" hidden>
+  <header class="bar">
+    <button class="to-home" type="button">All decks</button>
+  </header>
+  <h1>Saved questions</h1>
+  <div id="saved-list"></div>
+</main>
+
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
