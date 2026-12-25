@@ -3,12 +3,14 @@ const $ = (id) => document.getElementById(id);
 // Small line drawings, one per category
 const EMBLEMS = {
   "growing-up": '<path class="f" d="M8 30 32 10l24 20z"/><path d="M14 30v24h36V30M27 54V40h10v14M19 36h5v6h-5zM40 36h5v6h-5zM43 19v-8h5v12"/>',
+  "gilleys": '<path class="f" d="M14 24h28v32H14z"/><path d="M42 30h6a5 5 0 0 1 5 5v9a5 5 0 0 1-5 5h-6M22 32v16M28 32v16M34 32v16"/><path d="M14 26c-5 0-7-4-5-7 1-3 4-4 7-3 1-5 6-8 11-6 4-3 10-1 11 3 5-1 9 3 8 7-1 4-4 6-8 6z" fill="#FBF4E2"/>',
   "hodges": '<path class="f" d="M32 6c7 0 11 4 12 9 6 0 11 5 11 11 0 7-5 11-12 11H21C14 37 9 33 9 26c0-6 5-11 11-11 1-5 5-9 12-9z"/><path d="M32 57V26M32 40l-9-8M32 35l8-7M22 57h20"/>',
   "new-orleans": '<path class="f" d="M23 18h18l-4 18H27z"/><path d="M21 18h22L32 8zM32 8V4M27 36h10M32 36v22M24 58h16M32 43c-6 0-8 3-8 6M32 43c6 0 8 3 8 6M32 22v8"/>',
   "service": '<path class="f" d="m32 27 4.400 9.500 10.300 1.300-7.600 7.100 2 10.200L32 50l-9.100 5.100 2-10.200-7.600-7.100 10.300-1.300z"/><path d="M21 6h22v13l-11 8-11-8zM28 6v18M36 6v18"/>',
   "love-family": '<path class="f" d="M32 19s-8-4.500-8-9.500A4.300 4.300 0 0 1 32 7a4.300 4.300 0 0 1 8 2.500c0 5-8 9.500-8 9.500z"/><circle cx="23" cy="41" r="14"/><circle cx="41" cy="41" r="14"/>',
   "world": '<path class="f" d="M8 22h48v32H8z"/><path d="M24 22v-8h16v8M17 22v32M47 22v32M8 54v3M56 54v3"/><circle cx="32" cy="38" r="6" fill="#FBF4E2"/>',
   "loves": '<path class="f" d="M14 23c0-7 5-12 11-12 6 0 10 4 11 9 2 8 9 13 20 19-8 5-18 7-26 5-9-2-16-10-16-21z"/><path d="M14 20 6 23l8 3M27 30c3 6 10 9 18 9M28 44l-2 9M35 45l-1 8M8 54c14-2 32-2 48 0"/><circle cx="23" cy="19" r="1.300" fill="#FBF4E2" stroke="#FBF4E2"/>',
+  "dogs-baseball": '<circle cx="32" cy="32" r="23" fill="#FBF4E2"/><path d="M17 14.500c8 10 8 25 0 35M47 14.500c-8 10-8 25 0 35" stroke="#B04C0E"/><path d="m18 22 6-3M20.500 29l6-1M20.500 35l6 1M18 42l6 3M46 22l-6-3M43.500 29l-6-1M43.500 35l-6 1M46 42l-6 3" stroke="#B04C0E"/>',
   "matters": '<path class="f" d="M25 28h14v24H25z"/><path d="M32 28v-5M32 23c-5-3-5-8 0-15 5 7 5 12 0 15zM17 52h30c0 4-4 6-8 6H25c-4 0-8-2-8-6zM47 53c6-1 7-8 1-8"/>',
 };
 const emblem = (id) => `<svg class="emblem" viewBox="0 0 64 64" aria-hidden="true">${EMBLEMS[id] || ""}</svg>`;
